@@ -1,0 +1,133 @@
+[
+  {
+    "ContainingType": "DBOIBS.Controller.FornecedorController",
+    "Method": "CreateFornecedor",
+    "RelativePath": "api/Fornecedor/create-fornecedor",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "fornecedor",
+        "Type": "DBOIBS.Dtos.FornecedorDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DBOIBS.Controller.FornecedorController",
+    "Method": "DeleteFornecedor",
+    "RelativePath": "api/Fornecedor/delete-fornecedor",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CNPJ",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DBOIBS.Controller.FornecedorController",
+    "Method": "ExportToExcel",
+    "RelativePath": "api/Fornecedor/export-excel",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DBOIBS.Controller.FornecedorController",
+    "Method": "GetFornecedores",
+    "RelativePath": "api/Fornecedor/get-fornecedores",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DBOIBS.Controller.FornecedorController",
+    "Method": "GetFornecedoresByFamilyEstado",
+    "RelativePath": "api/Fornecedor/get-fornecedores-by-family-estado",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "familia",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "estado",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DBOIBS.Controller.FornecedorController",
+    "Method": "GetFornecedoresById",
+    "RelativePath": "api/Fornecedor/get-fornecedores-by-id",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CNPJ",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DBOIBS.Controller.FornecedorController",
+    "Method": "UpdateFornecedor",
+    "RelativePath": "api/Fornecedor/update-fornecedor",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CNPJ",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "fornecedor",
+        "Type": "DBOIBS.Dtos.FornecedorDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DBOIBS.Controller.FornecedorController",
+    "Method": "UpdateStar",
+    "RelativePath": "api/Fornecedor/update-star",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CNPJ",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "star",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

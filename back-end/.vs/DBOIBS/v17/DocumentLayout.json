@@ -1,0 +1,232 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|c:\\users\\pichau\\documents\\dboibs\\dboibs\\dboibs\\dtos\\fornecedordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|solutionrelative:dboibs\\dtos\\fornecedordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|c:\\users\\pichau\\documents\\dboibs\\dboibs\\dboibs\\interfaces\\ifornecedores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|solutionrelative:dboibs\\interfaces\\ifornecedores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|c:\\users\\pichau\\documents\\dboibs\\dboibs\\dboibs\\dtos\\fornecedorstardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|solutionrelative:dboibs\\dtos\\fornecedorstardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|c:\\users\\pichau\\documents\\dboibs\\dboibs\\dboibs\\dtos\\dados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|solutionrelative:dboibs\\dtos\\dados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|c:\\users\\pichau\\documents\\dboibs\\dboibs\\dboibs\\services\\sfornecedores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|solutionrelative:dboibs\\services\\sfornecedores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|c:\\users\\pichau\\documents\\dboibs\\dboibs\\dboibs\\controller\\fornecedorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|solutionrelative:dboibs\\controller\\fornecedorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|c:\\users\\pichau\\documents\\dboibs\\dboibs\\dboibs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|solutionrelative:dboibs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|c:\\users\\pichau\\documents\\dboibs\\dboibs\\dboibs\\models\\usersmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|solutionrelative:dboibs\\models\\usersmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|c:\\users\\pichau\\documents\\dboibs\\dboibs\\dboibs\\models\\fornecedormodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|solutionrelative:dboibs\\models\\fornecedormodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|c:\\users\\pichau\\documents\\dboibs\\dboibs\\dboibs\\database\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|solutionrelative:dboibs\\database\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|c:\\users\\pichau\\documents\\dboibs\\dboibs\\dboibs\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|solutionrelative:dboibs\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|c:\\users\\pichau\\documents\\dboibs\\dboibs\\dboibs\\dboibs.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{33C8741C-7173-4B3B-90E3-85755D2C52B3}|DBOIBS\\DBOIBS.csproj|solutionrelative:dboibs\\dboibs.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FornecedorStarDto.cs",
+              "DocumentMoniker": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\Dtos\\FornecedorStarDto.cs",
+              "RelativeDocumentMoniker": "DBOIBS\\Dtos\\FornecedorStarDto.cs",
+              "ToolTip": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\Dtos\\FornecedorStarDto.cs",
+              "RelativeToolTip": "DBOIBS\\Dtos\\FornecedorStarDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T19:15:00.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FornecedorController.cs",
+              "DocumentMoniker": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\Controller\\FornecedorController.cs",
+              "RelativeDocumentMoniker": "DBOIBS\\Controller\\FornecedorController.cs",
+              "ToolTip": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\Controller\\FornecedorController.cs",
+              "RelativeToolTip": "DBOIBS\\Controller\\FornecedorController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAA4wF4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T14:22:45.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Sfornecedores.cs",
+              "DocumentMoniker": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\Services\\Sfornecedores.cs",
+              "RelativeDocumentMoniker": "DBOIBS\\Services\\Sfornecedores.cs",
+              "ToolTip": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\Services\\Sfornecedores.cs",
+              "RelativeToolTip": "DBOIBS\\Services\\Sfornecedores.cs",
+              "ViewState": "AgIAAO4AAAAAAAAAAAAAwAgBAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T22:08:18.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\Program.cs",
+              "RelativeDocumentMoniker": "DBOIBS\\Program.cs",
+              "ToolTip": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\Program.cs",
+              "RelativeToolTip": "DBOIBS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T21:38:48.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IFornecedores.cs",
+              "DocumentMoniker": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\Interfaces\\IFornecedores.cs",
+              "RelativeDocumentMoniker": "DBOIBS\\Interfaces\\IFornecedores.cs",
+              "ToolTip": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\Interfaces\\IFornecedores.cs",
+              "RelativeToolTip": "DBOIBS\\Interfaces\\IFornecedores.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T02:57:12.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FornecedorDto.cs",
+              "DocumentMoniker": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\Dtos\\FornecedorDto.cs",
+              "RelativeDocumentMoniker": "DBOIBS\\Dtos\\FornecedorDto.cs",
+              "ToolTip": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\Dtos\\FornecedorDto.cs",
+              "RelativeToolTip": "DBOIBS\\Dtos\\FornecedorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T02:50:43.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UsersModel.cs",
+              "DocumentMoniker": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\Models\\UsersModel.cs",
+              "RelativeDocumentMoniker": "DBOIBS\\Models\\UsersModel.cs",
+              "ToolTip": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\Models\\UsersModel.cs",
+              "RelativeToolTip": "DBOIBS\\Models\\UsersModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T22:28:02.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\appsettings.json",
+              "RelativeDocumentMoniker": "DBOIBS\\appsettings.json",
+              "ToolTip": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\appsettings.json",
+              "RelativeToolTip": "DBOIBS\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-09T21:39:38.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dados.cs",
+              "DocumentMoniker": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\Dtos\\Dados.cs",
+              "RelativeDocumentMoniker": "DBOIBS\\Dtos\\Dados.cs",
+              "ToolTip": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\Dtos\\Dados.cs",
+              "RelativeToolTip": "DBOIBS\\Dtos\\Dados.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T22:10:53.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FornecedorModel.cs",
+              "DocumentMoniker": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\Models\\FornecedorModel.cs",
+              "RelativeDocumentMoniker": "DBOIBS\\Models\\FornecedorModel.cs",
+              "ToolTip": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\Models\\FornecedorModel.cs",
+              "RelativeToolTip": "DBOIBS\\Models\\FornecedorModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T21:08:10.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Database.cs",
+              "DocumentMoniker": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\Database\\Database.cs",
+              "RelativeDocumentMoniker": "DBOIBS\\Database\\Database.cs",
+              "ToolTip": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\Database\\Database.cs",
+              "RelativeToolTip": "DBOIBS\\Database\\Database.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T21:28:27.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DBOIBS",
+              "DocumentMoniker": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\DBOIBS.csproj",
+              "RelativeDocumentMoniker": "DBOIBS\\DBOIBS.csproj",
+              "ToolTip": "C:\\Users\\Pichau\\Documents\\DBOIBS\\DBOIBS\\DBOIBS\\DBOIBS.csproj",
+              "RelativeToolTip": "DBOIBS\\DBOIBS.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-09T21:26:44.488Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

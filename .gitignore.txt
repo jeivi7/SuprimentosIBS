@@ -1,0 +1,10 @@
+# Backend (ASP.NET Core)
+back-end/bin/
+back-end/obj/
+
+# Frontend (React + Vite)
+front-end/node_modules/
+front-end/dist/
+
+# Arquivos de configuração sensíveis
+*.env
